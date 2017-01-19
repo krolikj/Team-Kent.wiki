@@ -6,8 +6,6 @@
 
 	Yasir Al-Jaroof has great experience and knowledge in java. he also has some  experience in C#, C, and C++. He's new to the development of web application and is looking forward to learning and developing this project.
 
-***
-
 	To get into more details, the website that will be created will allow users to select symptoms or issues that they may be dealing with. As the user selects these, a list of options will display showing the best services in Kent county for treatment and recovery. On the back end of the system, we will have a SQL database that the system will pull from and display. The front end of the application will offer a list of possible symptoms that may be selected starting very broad and will narrow down as more symptoms are selected.
 
 Ethical Considerations

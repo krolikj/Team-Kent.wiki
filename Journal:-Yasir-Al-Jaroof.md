@@ -1,3 +1,9 @@
+1/30/2017: 2 hour - Work on Feasibility Study.  
+
+1/30/2017: 1 hour - Research.
+
+1/30/2017: 30 min - team Discussion.
+
 1/18/2017: 30 min - Work on Prospectus.
 
 1/19/2017: 1 hour - Work on GitHub Bootcamp.

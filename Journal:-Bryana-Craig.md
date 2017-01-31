@@ -4,4 +4,8 @@
 
 1/19/2017: 30 minutes - GitHub Bootcamp
 
+1/30/2017: 1 hour - Discussed Feasibility Study
+
+1/31/2017: 2 hours - Produced Feasibility Study documents and slides
+
 ![](http://i.imgur.com/6kOSDvr.png)

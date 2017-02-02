@@ -8,4 +8,8 @@
 
 1/31/2017: 2 hours - Produced Feasibility Study documents and slides
 
+***
+
+Total: 4 hours, 35 minutes
+
 ![](http://i.imgur.com/6kOSDvr.png)

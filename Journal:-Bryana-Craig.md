@@ -8,9 +8,11 @@
 
 1/31/2017: 2 hours - Produced Feasibility Study documents and slides
 
+2/5/2017: 1 hour - Codecademy JavaScript practice
+
 ***
 
-Total: 4 hours, 35 minutes
+Total: 5 hours, 35 minutes
 ***
 
 

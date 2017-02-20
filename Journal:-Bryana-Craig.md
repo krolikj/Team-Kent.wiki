@@ -10,9 +10,11 @@
 
 2/5/2017: 1 hour - Codecademy JavaScript practice
 
+2/19/2017: 4 hours, 30 minutes - Code webpage and decision tree
+
 ***
 
-Total: 5 hours, 35 minutes
+Total: 10 hours, 5 minutes
 ***
 
 

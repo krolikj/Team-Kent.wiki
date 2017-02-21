@@ -1,6 +1,9 @@
 ---------------------------------------------------
-Total Time: 5 hours.
+Total Time: 7 hours.
 ---------------------------------------------------
+
+
+1/17/2017: 2 hour - research and create DB
 
 1/30/2017: 2 hour - Work on Feasibility Study.  
 

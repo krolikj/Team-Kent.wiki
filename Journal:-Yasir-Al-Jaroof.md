@@ -1,20 +1,20 @@
 ---------------------------------------------------
-Total Time: 7 hours.
+Total Time: 9 hours.
 ---------------------------------------------------
 
 1/18/2017: 30 min - Work on Prospectus.
 
 1/19/2017: 1 hour - Work on GitHub Bootcamp.
 
-1/30/2017: 2 hour - Work on Feasibility Study.  
+1/30/2017: 2 hours - Work on Feasibility Study.  
 
 1/30/2017: 1 hour - Research.
 
 1/30/2017: 30 min - team Discussion.
 
-2/17/2017: 2 hour - research and create DB
+2/17/2017: 2 hours - research and create DB
 
-
+2/26/2017: 2 hours - research PHP
 
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

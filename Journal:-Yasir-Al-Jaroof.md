@@ -1,5 +1,5 @@
 ---------------------------------------------------
-Total Time: 9 hours.
+Total Time: 12 hours.
 ---------------------------------------------------
 
 1/18/2017: 30 min - Work on Prospectus.
@@ -12,9 +12,10 @@ Total Time: 9 hours.
 
 1/30/2017: 30 min - team Discussion.
 
-2/17/2017: 2 hours - research and create DB
+2/17/2017: 2 hours - research and create DB.
 
-2/26/2017: 2 hours - research PHP
+2/26/2017: 2 hours - research PHP.
 
+2/27/2017: 3 hours - php, mysql- setup & tutorial.
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

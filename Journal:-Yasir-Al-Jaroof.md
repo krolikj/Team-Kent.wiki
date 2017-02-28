@@ -16,6 +16,6 @@ Total Time: 12 hours.
 
 2/26/2017: 2 hours - research PHP.
 
-2/27/2017: 3 hours - php, mysql- setup & tutorial.
+2/27/2017: 3 hours - php, mysql- setup & tutorials.
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

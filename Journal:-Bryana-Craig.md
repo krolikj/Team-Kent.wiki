@@ -12,9 +12,11 @@
 
 2/19/2017: 4 hours, 30 minutes - Code webpage and decision tree
 
+2/28/2017: 30 minutes - Research SQL in HTML and PouchDB, decision trees in SQL
+
 ***
 
-Total: 10 hours, 5 minutes
+Total: 10 hours, 35 minutes
 ***
 
 

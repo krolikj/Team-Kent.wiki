@@ -22,4 +22,8 @@ Total Time: 16 hours.
 
 2/28/2017: 3 hours - code with php.
 
+---------------------------------------------------
+Total Time: 16 hours.
+---------------------------------------------------
+
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

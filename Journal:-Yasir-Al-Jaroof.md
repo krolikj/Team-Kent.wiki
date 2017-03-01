@@ -20,7 +20,7 @@ Total Time: 16 hours.
 
 2/28/2017: 1 hours - research html 
 
-2/28/2017: 3 hours - code with php.
+2/28/2017: 3 hours - coding  with php.
 
 ---------------------------------------------------
 Total Time: 16 hours.

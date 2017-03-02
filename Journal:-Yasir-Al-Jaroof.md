@@ -1,5 +1,5 @@
 ---------------------------------------------------
-Total Time: 16 hours.
+Total Time: 17 hours.
 ---------------------------------------------------
 
 1/18/2017: 30 min - Work on Prospectus.
@@ -25,7 +25,7 @@ Total Time: 16 hours.
 3/1/2017: 1 hour - coding - adding new tables to the database.
 
 ---------------------------------------------------
-Total Time: 16 hours.
+Total Time: 17 hours.
 ---------------------------------------------------
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

@@ -18,9 +18,11 @@ Total Time: 16 hours.
 
 2/27/2017: 3 hours - php, mysql- setup & tutorials.
 
-2/28/2017: 1 hours - research html 
+2/28/2017: 1 hours - research html. 
 
 2/28/2017: 3 hours - coding  with php.
+
+3/1/2017: 1 hour - coding - adding new tables to the database.
 
 ---------------------------------------------------
 Total Time: 16 hours.

@@ -22,7 +22,7 @@ Total Time: 17 hours.
 
 2/28/2017: 3 hours - coding  with php.
 
-3/1/2017: 1 hour - coding - adding new tables to the database.
+3/1/2017: 1 hour - coding - added new tables to the database.
 
 ---------------------------------------------------
 Total Time: 17 hours.

@@ -20,9 +20,11 @@ Total Time: 17 hours.
 
 2/28/2017: 1 hours - research html. 
 
-2/28/2017: 3 hours - coding  with php.
+2/28/2017: 3 hours - coding - php.
 
-3/1/2017: 1 hour - coding - added new tables to the database.
+3/1/2017: 1 hour - coding - add new tables to the database.
+
+3/8/2017: 30 min - add coordinates table.
 
 ---------------------------------------------------
 Total Time: 17 hours.

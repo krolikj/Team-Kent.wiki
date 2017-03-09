@@ -1,5 +1,5 @@
 ---------------------------------------------------
-Total Time: 17 hours :30 min
+Total Time: 17 hours :30 minutes
 ---------------------------------------------------
 
 1/18/2017: 30 min - Work on Prospectus.
@@ -27,7 +27,7 @@ Total Time: 17 hours :30 min
 3/8/2017: 30 min - add coordinates table.
 
 ---------------------------------------------------
-Total Time: 17 hours :30 min
+Total Time: 17 hours :30 minutes
 ---------------------------------------------------
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

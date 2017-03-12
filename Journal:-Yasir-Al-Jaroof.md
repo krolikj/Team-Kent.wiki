@@ -1,5 +1,5 @@
 ---------------------------------------------------
-Total Time: 17 hours :30 minutes
+Total Time: 20 hours :30 minutes
 ---------------------------------------------------
 
 1/18/2017: 30 min - Work on Prospectus.
@@ -26,8 +26,12 @@ Total Time: 17 hours :30 minutes
 
 3/8/2017: 30 min - add coordinates table.
 
+3/11/2017: 1 hour - research javascript.
+
+3/11/2017: 2 hours - updated the map.
+
 ---------------------------------------------------
-Total Time: 17 hours :30 minutes
+Total Time: 20 hours :30 minutes
 ---------------------------------------------------
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

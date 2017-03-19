@@ -40,8 +40,7 @@ Josh Krolik
 * Database design
 
 Yasir Al-Jaroof
-* 
-
+* Sevrer-Side
 ### Teamwork Policies
 * Communicate with group members frequently
 * Notify team members when updating or working on a specific part

@@ -1,5 +1,5 @@
 ---------------------------------------------------
-Total Time: 21 hours
+Total Time: 22 hours
 ---------------------------------------------------
 
 1/18/2017: 30 min - Work on Prospectus.
@@ -30,10 +30,12 @@ Total Time: 21 hours
 
 3/11/2017: 2 hours - updated the map.
 
+3/17/2017: 1 hour - research CSS.
+
 3/17/2017: 30 min - making the website mobile-friendly
 
 ---------------------------------------------------
-Total Time: 21 hours 
+Total Time: 22 hours 
 ---------------------------------------------------
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

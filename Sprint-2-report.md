@@ -1,5 +1,5 @@
-###                                 Team Kent - Sprint 2 Report 
-###                  Prepared by: Joshua Krolik, Bryana Craig, Yasir Al-Jaroof
+###   Team Kent - Sprint 2 Report 
+## Prepared by: Joshua Krolik, Bryana Craig, Yasir Al-Jaroof
 
 ### Intended progress
 For the second sprint, our projected goal was to have a fully implemented back end of the website and complex bootstrap website. This included setting up the server side, the database for the decision tree, map functionality, and making the website mobile-friendly. 

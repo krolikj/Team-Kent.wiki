@@ -1,5 +1,5 @@
 ---------------------------------------------------
-Total Time: 22 hours
+Total Time: 23 hours
 ---------------------------------------------------
 
 1/18/2017: 30 min - Work on Prospectus.
@@ -34,8 +34,10 @@ Total Time: 22 hours
 
 3/17/2017: 30 min - making the website mobile-friendly
 
+3/19/2017: 1 hour - working on sprint 2 report.
+
 ---------------------------------------------------
-Total Time: 22 hours 
+Total Time: 23 hours 
 ---------------------------------------------------
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

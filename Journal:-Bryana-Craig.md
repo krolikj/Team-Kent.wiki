@@ -14,9 +14,17 @@
 
 2/28/2017: 30 minutes - Research SQL in HTML and PouchDB, decision trees in SQL
 
+3/17/2017: 4.5 hours - Implementing map functionality
+
+3/18/2017: 5 hours - Working out issues in communication between database and map API
+
+3/19/2017: 3 hours - Creating refresh function for map and working out how to pull info from database into the map
+
+3/20/2017: 1 hour - Testing, adding to report, final modifications
+
 ***
 
-Total: 10 hours, 35 minutes
+Total: 24 hours, 5 minutes
 ***
 
 

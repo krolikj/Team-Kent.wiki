@@ -1,5 +1,5 @@
 ---------------------------------------------------
-Total Time: 23 hours
+Total Time: 28 hours
 ---------------------------------------------------
 
 1/18/2017: 30 min - Work on Prospectus.
@@ -36,8 +36,10 @@ Total Time: 23 hours
 
 3/19/2017: 1 hour - working on sprint 2 report.
 
+3/20/2017: 5 hours - working on map.
+
 ---------------------------------------------------
-Total Time: 23 hours 
+Total Time: 28 hours 
 ---------------------------------------------------
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

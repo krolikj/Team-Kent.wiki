@@ -10,6 +10,7 @@ The back end of the website has been implemented. Now the data is stored in the 
 The font size now changes depending on the screen size, which makes it suitable for mobile devices. For the map functionality, the server passes the buildings information to the client side to place it on the map. 
 
 ### Problems Encountered
+Adding map functionality created some difficulties since the map had to update after the user traversed the decision tree. Bringing the information in from the database to the website and displaying it on the map through Google's API proved to have some issues.
 
 ### Projected Progress
 For the next sprint,  we would like to implement admin functionality, which includes login/logout functionality, and add/delete questions and answers functionality. 

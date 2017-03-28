@@ -1,5 +1,5 @@
 ---------------------------------------------------
-Total Time: 33 hours
+Total Time: 34 hours
 ---------------------------------------------------
 
 1/18/2017: 30 min - Work on Prospectus.
@@ -42,8 +42,10 @@ Total Time: 33 hours
 
 3/20/2017: 2 hours - finishing up map functionality.
 
+3/27/2017: 1 hour - research php, html.
+
 ---------------------------------------------------
-Total Time: 33 hours 
+Total Time: 34 hours 
 ---------------------------------------------------
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

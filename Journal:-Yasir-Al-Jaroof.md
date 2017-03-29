@@ -1,5 +1,5 @@
 ---------------------------------------------------
-Total Time: 34 hours
+Total Time: 37 hours
 ---------------------------------------------------
 
 1/18/2017: 30 min - Work on Prospectus.
@@ -44,8 +44,10 @@ Total Time: 34 hours
 
 3/27/2017: 1 hour - research php, html.
 
+3/28/2017: 3 hours - work on login functionality.
+
 ---------------------------------------------------
-Total Time: 34 hours 
+Total Time: 37 hours 
 ---------------------------------------------------
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

@@ -1,5 +1,5 @@
 ---------------------------------------------------
-Total Time: 42 hours
+Total Time: 44 hours
 ---------------------------------------------------
 
 1/18/2017: 30 min - Work on Prospectus.
@@ -50,8 +50,10 @@ Total Time: 42 hours
 
 3/28/2017: 1 hours - delete answers functionality.
 
+3/28/2017: 2 hours - adding/deleting building functionality.
+
 ---------------------------------------------------
-Total Time: 42 hours 
+Total Time: 44 hours 
 ---------------------------------------------------
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

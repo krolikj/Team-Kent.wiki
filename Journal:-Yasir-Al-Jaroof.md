@@ -1,5 +1,5 @@
 ---------------------------------------------------
-Total Time: 37 hours
+Total Time: 41 hours
 ---------------------------------------------------
 
 1/18/2017: 30 min - Work on Prospectus.
@@ -46,8 +46,10 @@ Total Time: 37 hours
 
 3/28/2017: 3 hours - work on login functionality.
 
+3/28/2017: 4 hours - work on login, adding answers.
+
 ---------------------------------------------------
-Total Time: 37 hours 
+Total Time: 41 hours 
 ---------------------------------------------------
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

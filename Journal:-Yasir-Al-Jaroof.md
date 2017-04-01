@@ -54,6 +54,8 @@ Total Time: 49 hours
 
 3/29/2017: 5 hours - adding questions functionality.
 
+3/31/2017: 3 hours - update the database when a building is added or deleted.
+
 ---------------------------------------------------
 Total Time: 49 hours 
 ---------------------------------------------------

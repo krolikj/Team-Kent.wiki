@@ -1,5 +1,5 @@
 ---------------------------------------------------
-Total Time: 49 hours
+Total Time: 52 hours
 ---------------------------------------------------
 
 1/18/2017: 30 min - Work on Prospectus.
@@ -57,7 +57,7 @@ Total Time: 49 hours
 3/31/2017: 3 hours - update the database when a building is added or deleted.
 
 ---------------------------------------------------
-Total Time: 49 hours 
+Total Time: 52 hours 
 ---------------------------------------------------
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

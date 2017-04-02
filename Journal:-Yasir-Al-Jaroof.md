@@ -1,5 +1,5 @@
 ---------------------------------------------------
-Total Time: 60 hours
+Total Time: 61 hours
 ---------------------------------------------------
 
 1/18/2017: 30 min - Work on Prospectus.
@@ -58,8 +58,10 @@ Total Time: 60 hours
 
 4/1/2017: 8 hours - rewrote backend.php file, fixed add/delete functions for questions, answers, and buildings.
 
+4/2/2017: 1 hour - debugging. 
+
 ---------------------------------------------------
-Total Time: 60 hours 
+Total Time: 61 hours 
 ---------------------------------------------------
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

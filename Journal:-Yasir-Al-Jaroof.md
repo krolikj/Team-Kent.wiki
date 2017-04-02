@@ -56,6 +56,8 @@ Total Time: 52 hours
 
 3/31/2017: 3 hours - update the database when a building is added or deleted.
 
+4/1/2017: 8 hours - rewrote backend.php file, fixed add/delete functions for questions, answers, and buildings.
+
 ---------------------------------------------------
 Total Time: 52 hours 
 ---------------------------------------------------

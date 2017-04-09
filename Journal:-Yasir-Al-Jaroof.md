@@ -1,5 +1,5 @@
 ---------------------------------------------------
-Total Time: 64 hours
+Total Time: 66 hours
 ---------------------------------------------------
 
 1/18/2017: 30 min - Work on Prospectus.
@@ -62,8 +62,10 @@ Total Time: 64 hours
 
 4/2/2017: 3 hours - debugging. 
 
+4/9/2017: 2 hours - testing
+
 ---------------------------------------------------
-Total Time: 64 hours 
+Total Time: 66 hours 
 ---------------------------------------------------
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

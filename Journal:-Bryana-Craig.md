@@ -22,9 +22,15 @@
 
 3/20/2017: 1 hour - Testing, adding to report, final modifications
 
+4/5/2017: 2 hours - Adjusting website colors and testing new admin panel.
+
+4/7/2017: 2.5 hours - Researching requirements to add user customization.
+
+4/9/2017: 7 hours - Redesigning the website's colors, layout, buttons, etc. Stuck on improving the dropdown so it doesn't display in the center.
+
 ***
 
-Total: 24 hours, 5 minutes
+Total: 35 hours, 35 minutes
 ***
 
 

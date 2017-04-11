@@ -28,9 +28,11 @@
 
 4/9/2017: 7 hours - Redesigning the website's colors, layout, buttons, etc. Stuck on improving the dropdown so it doesn't display in the center.
 
+4/10/2017: 4 hours - Creating the poster and slides for the presentation.
+
 ***
 
-Total: 35 hours, 35 minutes
+Total: 39 hours, 35 minutes
 ***
 
 

@@ -1,5 +1,5 @@
 ---------------------------------------------------
-Total Time: 66 hours
+Total Time: 67 hours
 ---------------------------------------------------
 
 1/18/2017: 30 min - Work on Prospectus.
@@ -64,8 +64,10 @@ Total Time: 66 hours
 
 4/9/2017: 2 hours - testing
 
+4/10/2017: 1 hour - poster.
+
 ---------------------------------------------------
-Total Time: 66 hours 
+Total Time: 67 hours 
 ---------------------------------------------------
 
 ![](https://github.com/yasiroh/Journal/blob/master/2.png)

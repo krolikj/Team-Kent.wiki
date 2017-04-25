@@ -30,9 +30,15 @@
 
 4/10/2017: 4 hours - Creating the poster and slides for the presentation.
 
+4/24/2017: 10 minutes: Creating the Lightning Talk slides.
+
+4/24/2017: 2 hours, 15 minutes - Creating the demo video. Many audio recording issues were had.
+
+4/25/2017: 1 hour - Work on Final Report
+
 ***
 
-Total: 39 hours, 35 minutes
+Total: 43 hours
 ***
 
 
